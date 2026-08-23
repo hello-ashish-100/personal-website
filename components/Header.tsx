@@ -33,6 +33,8 @@ export function Header() {
         </nav>
         <a
           href={portfolio.resume}
+          target="_blank"
+          rel="noopener noreferrer"
           className="rounded-md border border-slate-700 px-3 py-2 text-sm font-semibold text-white transition hover:border-teal-300"
         >
           Resume

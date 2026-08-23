@@ -6,11 +6,11 @@ export const portfolio = {
   email: "ashishjaiswal.work@gmail.com",
   linkedin: "https://www.linkedin.com/in/ashish-kumar-8118b71b8/",
   github: "https://github.com/hello-ashish-100",
-  resume: "/Ashish_Resume.pdf",
+  resume: "https://drive.google.com/file/d/1Ue_nUHJrOEyHJYGOOv0QSYlCCghi2A0g/view?usp=sharing",
   summary:
-    "Frontend Developer with over 1.5 years of experience building responsive, scalable web applications using modern JavaScript frameworks. Skilled in React, Next.js, and TypeScript, with a strong foundation in data structures and algorithms.",
+    "Frontend Developer with over 2+ years of experience building responsive, scalable web applications using modern JavaScript frameworks. Skilled in React, Next.js, and TypeScript, with a strong foundation in data structures and algorithms.",
   highlights: [
-    "Over 1.5 years building production frontend modules",
+    "Over 2+ years building production frontend modules",
     "React, Next.js, TypeScript, Tailwind CSS",
     "IIT Roorkee graduate with strong DSA foundation",
   ],
@@ -37,7 +37,7 @@ export const portfolio = {
       company: "Swivl",
       location: "Bangalore",
       role: "Software Developer - Frontend",
-      period: "Dec 2024 - Present",
+      period: "July 2024 - Present",
       points: [
         "Built the onboarding module end-to-end with UI and API integration.",
         "Merged Google and internal reviews into a single unified review system.",
@@ -46,19 +46,6 @@ export const portfolio = {
         "Built the Zones module so users can define geo-zones and work with location-based flows.",
         "Integrated Mixpanel for real-time analytics to monitor behavior and guide product improvements.",
         "Customized Mapbox to support freeform shape drawing for richer interactive mapping.",
-      ],
-    },
-    {
-      company: "Swivl",
-      location: "Bangalore",
-      role: "Frontend Developer Intern",
-      period: "Jul 2024 - Nov 2024",
-      points: [
-        "Developed scalable web apps with Next.js and TypeScript, keeping code maintainable and performant.",
-        "Implemented responsive UIs with React Hook Form and Tailwind CSS to improve form usability.",
-        "Applied Joi for robust form validation, input integrity, and clear user feedback.",
-        "Created responsive email templates using semantic HTML for cross-device rendering.",
-        "Delivered independent modules including Reports and Asset Setup.",
       ],
     },
     {
